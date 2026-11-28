@@ -1,0 +1,5 @@
+# Maintenance
+
+Dependabot checks the GitHub Actions used by this repository every week and proposes updates as pull requests. Review the release notes and CI before merging.
+
+The Hugo binary is downloaded directly in the Pages workflow, so Dependabot does not update it. When upgrading Hugo, update the workflow and the minimum version in the README, then run `just check` with that version.

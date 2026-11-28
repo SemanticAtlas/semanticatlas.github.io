@@ -6,6 +6,8 @@ Hugo source for the Semantic Atlas website and reusable brand assets. The copy d
 
 Install Hugo 0.170.1 or later, then run `just serve`. Run `just check` to build the site and verify its essential output. The site has no Hugo theme or JavaScript dependency. Fonts load from Google Fonts, with system fallbacks.
 
+Dependabot checks GitHub Actions weekly. Hugo is downloaded directly in the workflow and must be updated separately.
+
 The SVG logo, banner and social card are in `static/brand/`. See [the brand guide](docs/BRAND.md). GitHub Pages can build the site using the included workflow after Pages is configured to use GitHub Actions.
 
 Assisted-by: AI

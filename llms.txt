@@ -4,4 +4,5 @@
 
 - [README](README.md): build and development instructions.
 - [Brand guide](docs/BRAND.md): identity, voice and assets.
+- [Maintenance](docs/MAINTENANCE.md): dependency updates and Hugo upgrades.
 - [Project](https://github.com/SemanticAtlas/semantic-atlas): Obsidian plugin and current feature status.

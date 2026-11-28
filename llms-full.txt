@@ -3,3 +3,5 @@
 The Hugo website presents Semantic Atlas, an open-source project for exploring notes by meaning. The plugin is in early development. Related notes, semantic search and the link graph are available; themes, maps and missing-link discovery are planned. Notes are processed locally; the embedding model can be downloaded after confirmation or imported from files.
 
 The source has no Hugo theme or JavaScript dependency. Run `just serve` to preview and `just check` to build and check. The brand guide is in docs/BRAND.md; vector assets are in static/brand/.
+
+Dependabot checks GitHub Actions weekly. Hugo is downloaded directly in the workflow and must be upgraded separately; see docs/MAINTENANCE.md.

@@ -1,5 +1,6 @@
 #!/bin/sh
 set -eu
+test -s .github/dependabot.yml
 out=$(mktemp -d)
 trap 'rm -rf "$out"' EXIT
 hugo --destination "$out" --panicOnWarning
