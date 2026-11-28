@@ -1,0 +1,4 @@
+baseURL = 'https://semanticatlas.github.io/'
+locale = 'en-us'
+title = 'Semantic Atlas'
+disableKinds = ['taxonomy', 'term', 'RSS']

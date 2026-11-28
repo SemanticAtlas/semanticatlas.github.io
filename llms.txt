@@ -1,0 +1,7 @@
+# Semantic Atlas website
+
+> Hugo website for the open-source Semantic Atlas project.
+
+- [README](README.md): build and development instructions.
+- [Brand guide](docs/BRAND.md): identity, voice and assets.
+- [Project](https://github.com/SemanticAtlas/semantic-atlas): Obsidian plugin and current feature status.
