@@ -1,6 +1,6 @@
 # Semantic Atlas brand guide
 
-Semantic Atlas helps people discover connections between notes. The visual identity draws from a map: points represent notes, and lines suggest relationships. It should feel thoughtful, clear and open.
+Semantic Atlas is an open-source ecosystem that helps people discover connections between notes. Its core is application-independent; the Obsidian plugin is one application. The visual identity draws from a map: points represent notes, and lines suggest relationships. It should feel thoughtful, clear and open.
 
 - Name: **Semantic Atlas**; use two words, with both initials capitalized.
 - Tagline: **Find the connections in your notes.**

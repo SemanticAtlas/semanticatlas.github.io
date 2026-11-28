@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file. The format 
 
 ## [Unreleased]
 
+### Changed
+
+- Present Semantic Atlas as an application-independent ecosystem, with Obsidian as one application.
+
 ### Added
 
 - Weekly Dependabot updates for GitHub Actions.

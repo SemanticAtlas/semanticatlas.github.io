@@ -1,6 +1,6 @@
 # Semantic Atlas website
 
-The Hugo website presents Semantic Atlas, an open-source project for exploring notes by meaning. The plugin is in early development. Related notes, semantic search and the link graph are available; themes, maps and missing-link discovery are planned. Notes are processed locally; the embedding model can be downloaded after confirmation or imported from files.
+The Hugo website presents Semantic Atlas, an open-source ecosystem for exploring notes by meaning. Its core is application-independent and its Obsidian plugin is one application. The plugin is in early development. Related notes, semantic search and the link graph are available; themes, maps and missing-link discovery are planned. Notes are processed locally; the embedding model can be downloaded after confirmation or imported from files.
 
 The source has no Hugo theme or JavaScript dependency. Run `just serve` to preview and `just check` to build and check. The brand guide is in docs/BRAND.md; vector assets are in static/brand/.
 
