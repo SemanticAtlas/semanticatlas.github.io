@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Changed
 
+- Describe discovery features and disclose optional source-backed answer requests.
 - Reflect the core's new 3D environment and display capabilities in the development-build description.
 - Point Orbit Gizmo links to its new repository in the SemanticAtlas organization.
 - Present the applications, models, widget and shared libraries as distinct projects, and broaden the introduction beyond note exploration.
