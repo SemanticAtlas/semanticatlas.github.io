@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Semantic Atlas for Obsidian — Features</title>
+  <meta name="description" content="Explore the features of the Semantic Atlas plugin for Obsidian: search, related notes, graphs, maps and local analysis.">
+  <link rel="canonical" href="https://semanticatlas.github.io/obsidian/">
+  <link rel="icon" href="/brand/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="header wrap"><a class="brand" href="/"><img src="/brand/logo.svg" alt="" width="34" height="34"><span>Semantic Atlas</span></a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/#ecosystem">Projects</a><a class="nav-github" href="https://github.com/SemanticAtlas/semantic-atlas-obsidian">GitHub</a></nav></header>
+<main>
+  <section class="wrap">
+    <p class="eyebrow">APPLICATION · EARLY DEVELOPMENT</p>
+    <h1>Semantic Atlas<br><em>for Obsidian.</em></h1>
+    <p class="section-intro">Find connections in your vault through meaning and links, then explore, review and work with what you discover. The plugin is in development and is not yet in the Obsidian community plugin directory. The features below describe development builds; screenshots use a synthetic demonstration vault.</p>
+    <p><a class="button primary" href="https://github.com/SemanticAtlas/semantic-atlas-obsidian">Plugin repository and installation</a></p>
+  </section>
+  <section class="details wrap">
+    <p class="eyebrow">SEARCH AND DISCOVER</p><h2>Find the connections<br><em>you haven't made yet.</em></h2>
+    <div class="detail-grid">
+      <article><h3>Related notes</h3><p>Find notes close in meaning to the active note, inspect matching passages, pin or hide results, and insert a link when you choose. Suggested links remain proposals until you accept them.</p></article>
+      <article><h3>Semantic search</h3><p>Search by meaning and words, preview results, revisit search history and start a search from selected text. Experimental HyDE can use a configured language-model endpoint only after confirmation; it sends the query, which may contain selected note text.</p></article>
+      <article><h3>Work with sources</h3><p>Collect links and excerpts, create a Canvas or source-backed outline from a selection, and rank a Base by semantic proximity. Exports and edits require an explicit action.</p></article>
+    </div>
+  </section>
+  <figure class="screenshot wrap"><img src="/screenshots/related-notes-desktop.png" alt="Related notes and passages alongside an Obsidian note."><figcaption>Review related notes and their matching passages.</figcaption></figure>
+  <section class="details wrap">
+    <p class="eyebrow">EXPLORE AND UNDERSTAND</p><h2>See your knowledge<br><em>from different angles.</em></h2>
+    <div class="detail-grid">
+      <article><h3>Link graphs</h3><p>Explore explicit links globally or around a note, adjust depth and filters, and colour by semantic cluster. Accessible tables and keyboard navigation accompany the graph.</p></article>
+      <article><h3>Landscape and clusters</h3><p>See themes, central and bridge notes, compare clusters with folders and tags, and inspect potential links. An optional language model can name clusters after confirmation.</p></article>
+      <article><h3>2D explorer</h3><p>Place notes by meaning, select encodings for colours and sizes, filter links, explore paths and adjust physics, cohesion and anchoring. Projections include t-SNE, UMAP and PaCMAP.</p></article>
+      <article><h3>3D space</h3><p>Orbit the map, use the orientation cube, choose perspective or orthographic projection and adjust lighting and exposure. A ground grid and stars are optional; WebGL 2 is required for 3D.</p></article>
+      <article><h3>Dates and navigation</h3><p>Explore date-based timelines and navigate views with mouse, keyboard or touch. Reduced-motion preferences are respected.</p></article>
+    </div>
+  </section>
+  <figure class="screenshot wrap"><img src="/screenshots/landscape-desktop.png" alt="The Semantic Atlas landscape showing clusters in an Obsidian vault."><figcaption>Discover themes in the landscape.</figcaption></figure>
+  <figure class="screenshot wrap"><img src="/screenshots/explorer-desktop.png" alt="The 2D semantic explorer with notes arranged by meaning."><figcaption>Explore and configure the semantic map.</figcaption></figure>
+  <figure class="screenshot wrap"><img src="/screenshots/space-3d-desktop.png" alt="A three-dimensional semantic map coloured by cluster."><figcaption>Navigate the semantic map in 3D.</figcaption></figure>
+  <section class="details wrap">
+    <p class="eyebrow">YOUR DATA AND DEVICES</p><h2>Local by default.<br><em>Explicit by design.</em></h2>
+    <div class="detail-grid">
+      <article><h3>Local indexing</h3><p>Notes are processed on your device by default. Download a model after confirmation or import its files. The plugin has no account or telemetry.</p></article>
+      <article><h3>Model choice</h3><p>The default multilingual Granite model is about 129 MB including its tokenizer; evaluation has focused on English and French. The optional desktop Qwen model is about 651 MB and comes directly from Hugging Face. Model compatibility and resource needs vary.</p></article>
+      <article><h3>Mobile</h3><p>Mobile indexing is optional because of memory and battery. A computer can share a compact read-only index snapshot containing paths, hashes and vectors, but not note text, through your vault sync service.</p></article>
+    </div>
+    <p><a class="text-link" href="/privacy/">Privacy and optional network requests</a> · <a class="text-link" href="https://github.com/SemanticAtlas/semantic-atlas-obsidian#declarations">Plugin declarations</a></p>
+  </section>
+</main>
+<footer class="wrap footer"><a href="/">Semantic Atlas</a><a href="https://github.com/SemanticAtlas/semantic-atlas-obsidian">Plugin repository</a><a href="/privacy/">Privacy</a></footer>
+</body>
+</html>

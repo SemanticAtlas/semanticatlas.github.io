@@ -4,11 +4,14 @@ test -s .github/dependabot.yml
 out=$(mktemp -d)
 trap 'rm -rf "$out"' EXIT
 hugo --destination "$out" --panicOnWarning
-for f in index.html privacy/index.html privacy.html screenshots/link-graph-desktop.png screenshots/physics-desktop.png screenshots/space-3d-desktop.png brand/logo.svg brand/github-avatar.png brand/banner.svg brand/social-card.svg; do test -s "$out/$f"; done
+for f in index.html obsidian/index.html privacy/index.html privacy.html screenshots/link-graph-desktop.png screenshots/physics-desktop.png screenshots/space-3d-desktop.png screenshots/related-notes-desktop.png screenshots/explorer-desktop.png screenshots/landscape-desktop.png brand/logo.svg brand/github-avatar.png brand/banner.svg brand/social-card.svg; do test -s "$out/$f"; done
 grep -q 'APPLICATION-INDEPENDENT' "$out/index.html"
 grep -q 'Early development' "$out/index.html"
 grep -q 'suggested links' "$out/index.html"
 grep -q 'href="/privacy/"' "$out/index.html"
+grep -q 'href="/obsidian/"' "$out/index.html"
+grep -q 'not yet in the Obsidian community plugin directory' "$out/obsidian/index.html"
+grep -q 'related-notes-desktop.png' "$out/obsidian/index.html"
 grep -q 'url=/privacy/' "$out/privacy.html"
 grep -q 'screenshots/link-graph-desktop.png' "$out/index.html"
 grep -q 'screenshots/physics-desktop.png' "$out/index.html"
@@ -26,7 +29,7 @@ grep -q 'not a commitment to ship' "$out/index.html"
 grep -q 'ground grid and stars' "$out/index.html"
 grep -q 'may contain selected note text' "$out/privacy/index.html"
 for title in 'Semantic Atlas for Obsidian' 'Semantic Atlas for Progressive Web Office' 'Semantic Atlas models' 'Orbit Gizmo' 'Semantic Atlas core' 'Semantic Atlas engine' 'Semantic Atlas web'; do grep -q "$title" "$out/index.html"; done
-if grep -E 'href="(/|https://semanticatlas\.github\.io/)[^"]*\.html([#?][^"]*)?"' "$out/index.html" "$out/privacy/index.html"; then
+if grep -E 'href="(/|https://semanticatlas\.github\.io/)[^"]*\.html([#?][^"]*)?"' "$out/index.html" "$out/privacy/index.html" "$out/obsidian/index.html"; then
   echo 'Navigation links must use extensionless URLs' >&2
   exit 1
 fi

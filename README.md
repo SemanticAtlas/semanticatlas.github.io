@@ -2,7 +2,7 @@
 
 Hugo source for the Semantic Atlas website and reusable brand assets. The copy describes the project at its early-development stage; keep it and the privacy page aligned with the plugin README when features change.
 
-Use extensionless URLs for pages. The privacy page lives at `/privacy/`; the previous `/privacy.html` provides a client-side compatibility redirect.
+Use extensionless URLs for pages. The plugin feature page lives at `/obsidian/` and the privacy page at `/privacy/`; the previous `/privacy.html` provides a client-side compatibility redirect.
 
 ## Develop
 
