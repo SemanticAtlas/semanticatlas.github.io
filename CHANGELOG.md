@@ -6,6 +6,8 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Changed
 
+- Present the applications, models, widget and shared libraries as distinct projects, and broaden the introduction beyond note exploration.
+- Use the extensionless `/privacy/` URL and retain a compatibility redirect from `/privacy.html`.
 - Describe the broader development work, web/PWO architecture, multilingual models, mobile tradeoffs and exploratory roadmap; clarify HyDE privacy.
 - Present Semantic Atlas as an application-independent ecosystem, with Obsidian as one application.
 

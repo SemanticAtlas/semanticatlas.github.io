@@ -2,6 +2,8 @@
 
 Hugo source for the Semantic Atlas website and reusable brand assets. The copy describes the project at its early-development stage; keep it and the privacy page aligned with the plugin README when features change.
 
+Use extensionless URLs for pages. The privacy page lives at `/privacy/`; the previous `/privacy.html` provides a client-side compatibility redirect.
+
 ## Develop
 
 Install Hugo 0.170.1 or later, then run `just serve`. Run `just check` to build the site and verify its essential output. The site has no Hugo theme or JavaScript dependency. Fonts load from Google Fonts, with system fallbacks.

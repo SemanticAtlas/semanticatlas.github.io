@@ -5,5 +5,6 @@
 - [README](README.md): build and development instructions.
 - [Brand guide](docs/BRAND.md): identity, voice and assets.
 - [Maintenance](docs/MAINTENANCE.md): dependency updates and Hugo upgrades.
-- [Privacy](static/privacy.html): plugin and website privacy information.
-- [Project](https://github.com/SemanticAtlas/semantic-atlas): Obsidian plugin and current feature status.
+- [Privacy](https://semanticatlas.github.io/privacy/): plugin and website privacy information.
+- [Projects](https://semanticatlas.github.io/#ecosystem): applications, models, reusable libraries and Orbit Gizmo.
+- [Obsidian plugin](https://github.com/SemanticAtlas/semantic-atlas-obsidian): current feature status.
