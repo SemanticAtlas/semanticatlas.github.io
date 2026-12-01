@@ -8,7 +8,7 @@ The Obsidian page uses desktop and Android screenshots from the plugin repositor
 
 ## Develop
 
-Install Hugo 0.170.1 or later, then run `just serve`. Run `just check` to build the site and verify its essential output. The site has no Hugo theme or JavaScript dependency. Fonts load from Google Fonts, with system fallbacks.
+Install Hugo 0.170.1 or later, then run `just serve`. Run `just check` to build the site and verify its essential output. The site has no Hugo theme or JavaScript dependency. Fonts load from Google Fonts, with system fallbacks. The theme selector defaults to the system preference and stores an explicit auto, light or dark choice in browser local storage.
 
 Dependabot checks GitHub Actions weekly. Hugo is downloaded directly in the workflow and must be updated separately.
 

@@ -4,7 +4,12 @@ test -s .github/dependabot.yml
 out=$(mktemp -d)
 trap 'rm -rf "$out"' EXIT
 hugo --destination "$out" --panicOnWarning
-for f in index.html obsidian/index.html privacy/index.html privacy.html screenshots/link-graph-desktop.png screenshots/physics-desktop.png screenshots/space-3d-desktop.png screenshots/related-notes-desktop.png screenshots/explorer-desktop.png screenshots/landscape-desktop.png screenshots/clusters-desktop.png screenshots/model-consent-desktop.png screenshots/graph-expanded-mobile.png screenshots/explorer-mobile.png screenshots/landscape-mobile.png brand/logo.svg brand/github-avatar.png brand/banner.svg brand/social-card.svg; do test -s "$out/$f"; done
+for f in index.html obsidian/index.html privacy/index.html privacy.html theme.js screenshots/link-graph-desktop.png screenshots/physics-desktop.png screenshots/space-3d-desktop.png screenshots/related-notes-desktop.png screenshots/explorer-desktop.png screenshots/landscape-desktop.png screenshots/clusters-desktop.png screenshots/model-consent-desktop.png screenshots/graph-expanded-mobile.png screenshots/explorer-mobile.png screenshots/landscape-mobile.png brand/logo.svg brand/github-avatar.png brand/banner.svg brand/social-card.svg; do test -s "$out/$f"; done
+for page in index.html obsidian/index.html privacy/index.html; do
+  grep -q 'id="theme-choice"' "$out/$page"
+  grep -q 'theme.js' "$out/$page"
+done
+node tests/theme.cjs
 grep -q 'APPLICATION-INDEPENDENT' "$out/index.html"
 grep -q 'Early development' "$out/index.html"
 grep -q 'suggested links' "$out/index.html"

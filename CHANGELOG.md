@@ -15,6 +15,7 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Added
 
+- A persistent auto, light or dark theme selector on every page.
 - GitHub organization avatar PNG exported from the existing logo.
 - Weekly Dependabot updates for GitHub Actions.
 
