@@ -15,6 +15,7 @@ Semantic Atlas is an open-source ecosystem that helps people discover connection
 ## Assets
 
 - `static/brand/logo.svg`: square mark, suitable for a profile picture or favicon. Preserve its square proportions and allow breathing room.
+- `static/brand/github-avatar.png`: 512 × 512 export of the square mark for the GitHub organization avatar.
 - `static/brand/banner.svg`: 1600 × 400 landscape banner for repository or profile content.
 - `static/brand/social-card.svg`: 1200 × 630 share-card master. Export to PNG for platforms that do not support SVG previews.
 

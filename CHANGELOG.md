@@ -10,6 +10,7 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Added
 
+- GitHub organization avatar PNG exported from the existing logo.
 - Weekly Dependabot updates for GitHub Actions.
 
 - Initial Hugo website, brand guide, logo and banner masters.
