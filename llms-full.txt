@@ -1,6 +1,8 @@
 # Semantic Atlas website
 
-The Hugo website presents Semantic Atlas, an open-source ecosystem for exploring notes by meaning. Its core is application-independent and its Obsidian plugin is one application. The plugin is in early development. Related notes, semantic search, the link graph, themes, maps and suggested links are available. Notes are processed locally; the embedding model can be downloaded after confirmation or imported from files. An optional language model can send note titles to a configured endpoint after confirmation. The privacy page describes the plugin and website separately.
+The Hugo website presents Semantic Atlas, an open-source ecosystem for exploring notes by meaning. The core and engine are application-independent; the Obsidian plugin and web components for Progressive Web Office are separate applications or integrations. The plugin is in early development and is not in the Obsidian community directory. Current and ongoing development includes related notes, search, link and semantic graphs, themes, maps, source exports and optional language-model tools. Ideas for additional models, languages, shared views and richer 3D controls are explicitly marked as exploratory.
+
+Notes are processed locally by default; embedding models can be downloaded after confirmation or imported. Optional cluster naming sends titles and names to the chosen language-model endpoint after confirmation. Experimental HyDE sends the confirmed query, which can include selected note text. The privacy page describes the plugin and website separately. Granite is multilingual; the project's quality evaluations so far focus on English and French. Mobile indexing is optional, and desktop index snapshots can be shared.
 
 The source has no Hugo theme or JavaScript dependency. Run `just serve` to preview and `just check` to build and check. The brand guide is in docs/BRAND.md; vector assets and the GitHub avatar PNG are in static/brand/.
 

@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Changed
 
+- Describe the broader development work, web/PWO architecture, multilingual models, mobile tradeoffs and exploratory roadmap; clarify HyDE privacy.
 - Present Semantic Atlas as an application-independent ecosystem, with Obsidian as one application.
 
 ### Added

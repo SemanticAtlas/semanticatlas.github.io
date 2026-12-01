@@ -13,7 +13,7 @@
   <h2>Obsidian plugin</h2>
   <p>The plugin processes notes on your device by default. It has no telemetry, account, ads or paid features.</p>
   <p>With your confirmation, it downloads an embedding model from GitHub or, for the optional Qwen3 model, Hugging Face. You can import the files instead. The download does not send your notes.</p>
-  <p>An optional language model is off by default. If configured and explicitly requested, it sends note titles, interest-axis names and existing cluster names to your chosen endpoint after showing what will be sent. It does not send note content.</p>
+  <p>An optional language model is off by default. If configured and explicitly requested, cluster naming sends note titles, interest-axis names and existing cluster names to your chosen endpoint after showing what will be sent. In current development builds, experimental HyDE search instead sends the query, which may contain selected note text, after showing it for confirmation. Your chosen endpoint may be remote.</p>
   <p>The index and model are stored on your device. Optional index sharing writes note paths, content hashes and vectors, but not note text, to your vault for your sync service to transfer. Clearing local plugin data does not delete the shared folder.</p>
   <p>For details of file access, clipboard use and services, see the <a class="text-link" href="https://github.com/SemanticAtlas/semantic-atlas#declarations">plugin declarations</a>.</p>
   <h2>Website</h2>
