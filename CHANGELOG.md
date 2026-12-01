@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Changed
 
+- Reflect the core's new 3D environment and display capabilities in the development-build description.
 - Point Orbit Gizmo links to its new repository in the SemanticAtlas organization.
 - Present the applications, models, widget and shared libraries as distinct projects, and broaden the introduction beyond note exploration.
 - Use the extensionless `/privacy/` URL and retain a compatibility redirect from `/privacy.html`.

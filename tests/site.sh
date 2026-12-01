@@ -22,7 +22,8 @@ if grep -q 'github.com/s-celles/orbit-gizmo' "$out/index.html"; then
   exit 1
 fi
 grep -q 'not yet in the Obsidian community directory' "$out/index.html"
-grep -q 'not features available in the current released core' "$out/index.html"
+grep -q 'not a commitment to ship' "$out/index.html"
+grep -q 'ground grid and stars' "$out/index.html"
 grep -q 'may contain selected note text' "$out/privacy/index.html"
 for title in 'Semantic Atlas for Obsidian' 'Semantic Atlas for Progressive Web Office' 'Semantic Atlas models' 'Orbit Gizmo' 'Semantic Atlas core' 'Semantic Atlas engine' 'Semantic Atlas web'; do grep -q "$title" "$out/index.html"; done
 if grep -E 'href="(/|https://semanticatlas\.github\.io/)[^"]*\.html([#?][^"]*)?"' "$out/index.html" "$out/privacy/index.html"; then
