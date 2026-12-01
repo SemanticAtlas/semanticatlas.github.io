@@ -4,6 +4,8 @@ Hugo source for the Semantic Atlas website and reusable brand assets. The copy d
 
 Use extensionless URLs for pages. The plugin feature page lives at `/obsidian/` and the privacy page at `/privacy/`; the previous `/privacy.html` provides a client-side compatibility redirect.
 
+The Obsidian page uses desktop and Android screenshots from the plugin repository's synthetic demonstration vault. Keep captions and screenshots aligned with the development build they show.
+
 ## Develop
 
 Install Hugo 0.170.1 or later, then run `just serve`. Run `just check` to build the site and verify its essential output. The site has no Hugo theme or JavaScript dependency. Fonts load from Google Fonts, with system fallbacks.

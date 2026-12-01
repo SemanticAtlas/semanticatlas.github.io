@@ -4,14 +4,16 @@ test -s .github/dependabot.yml
 out=$(mktemp -d)
 trap 'rm -rf "$out"' EXIT
 hugo --destination "$out" --panicOnWarning
-for f in index.html obsidian/index.html privacy/index.html privacy.html screenshots/link-graph-desktop.png screenshots/physics-desktop.png screenshots/space-3d-desktop.png screenshots/related-notes-desktop.png screenshots/explorer-desktop.png screenshots/landscape-desktop.png brand/logo.svg brand/github-avatar.png brand/banner.svg brand/social-card.svg; do test -s "$out/$f"; done
+for f in index.html obsidian/index.html privacy/index.html privacy.html screenshots/link-graph-desktop.png screenshots/physics-desktop.png screenshots/space-3d-desktop.png screenshots/related-notes-desktop.png screenshots/explorer-desktop.png screenshots/landscape-desktop.png screenshots/clusters-desktop.png screenshots/model-consent-desktop.png screenshots/graph-expanded-mobile.png screenshots/explorer-mobile.png screenshots/landscape-mobile.png brand/logo.svg brand/github-avatar.png brand/banner.svg brand/social-card.svg; do test -s "$out/$f"; done
 grep -q 'APPLICATION-INDEPENDENT' "$out/index.html"
 grep -q 'Early development' "$out/index.html"
 grep -q 'suggested links' "$out/index.html"
 grep -q 'href="/privacy/"' "$out/index.html"
 grep -q 'href="/obsidian/"' "$out/index.html"
 grep -q 'not yet in the Obsidian community plugin directory' "$out/obsidian/index.html"
-grep -q 'related-notes-desktop.png' "$out/obsidian/index.html"
+for image in related-notes-desktop link-graph-desktop landscape-desktop clusters-desktop explorer-desktop physics-desktop space-3d-desktop model-consent-desktop graph-expanded-mobile explorer-mobile landscape-mobile; do
+  grep -q "screenshots/$image.png" "$out/obsidian/index.html"
+done
 grep -q 'url=/privacy/' "$out/privacy.html"
 grep -q 'screenshots/link-graph-desktop.png' "$out/index.html"
 grep -q 'screenshots/physics-desktop.png' "$out/index.html"
