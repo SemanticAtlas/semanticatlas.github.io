@@ -1,6 +1,6 @@
 # Semantic Atlas website
 
-Hugo source for the Semantic Atlas website and reusable brand assets. The copy describes the project at its early-development stage; keep it aligned with the plugin README when features change.
+Hugo source for the Semantic Atlas website and reusable brand assets. The copy describes the project at its early-development stage; keep it and the privacy page aligned with the plugin README when features change.
 
 ## Develop
 
