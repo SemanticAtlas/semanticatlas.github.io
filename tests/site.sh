@@ -16,6 +16,11 @@ grep -q 'screenshots/space-3d-desktop.png' "$out/index.html"
 grep -q 'Google Fonts' "$out/privacy/index.html"
 grep -q 'semantic-atlas-models' "$out/index.html"
 grep -q 'semantic-atlas-pwo' "$out/index.html"
+grep -q 'https://github.com/SemanticAtlas/orbit-gizmo' "$out/index.html"
+if grep -q 'github.com/s-celles/orbit-gizmo' "$out/index.html"; then
+  echo 'Orbit Gizmo links must use its current repository' >&2
+  exit 1
+fi
 grep -q 'not yet in the Obsidian community directory' "$out/index.html"
 grep -q 'not features available in the current released core' "$out/index.html"
 grep -q 'may contain selected note text' "$out/privacy/index.html"
