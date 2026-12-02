@@ -27,6 +27,8 @@ grep -q 'screenshots/space-3d-desktop.png' "$out/index.html"
 grep -q 'Google Fonts' "$out/privacy/index.html"
 grep -q 'semantic-atlas-models' "$out/index.html"
 grep -q 'semantic-atlas-pwo' "$out/index.html"
+grep -q 'https://github.com/SemanticAtlas/semantic-atlas-mcp' "$out/index.html"
+grep -q 'Semantic Atlas MCP' "$out/index.html"
 grep -q 'https://github.com/SemanticAtlas/orbit-gizmo' "$out/index.html"
 if grep -q 'github.com/s-celles/orbit-gizmo' "$out/index.html"; then
   echo 'Orbit Gizmo links must use its current repository' >&2

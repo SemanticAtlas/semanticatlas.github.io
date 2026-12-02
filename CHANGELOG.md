@@ -17,6 +17,8 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Added
 
+- List the optional Semantic Atlas MCP desktop companion in the ecosystem.
+
 - A persistent auto, light or dark theme selector on every page.
 - GitHub organization avatar PNG exported from the existing logo.
 - Weekly Dependabot updates for GitHub Actions.

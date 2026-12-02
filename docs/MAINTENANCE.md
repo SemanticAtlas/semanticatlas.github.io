@@ -5,3 +5,5 @@ Dependabot checks the GitHub Actions used by this repository every week and prop
 The Hugo binary is downloaded directly in the Pages workflow, so Dependabot does not update it. When upgrading Hugo, update the workflow and the minimum version in the README, then run `just check` with that version.
 
 Use extensionless page links and preserve existing addresses when pages move. GitHub Pages serves `/privacy/` from `static/privacy/index.html`; the old `/privacy.html` is a client-side redirect with a fallback link.
+
+Keep the project list aligned with the organization profile. The optional Semantic Atlas MCP companion is a separate desktop-only extension; its server starts stopped, defaults to read-only access and requires human approval for note edits.
