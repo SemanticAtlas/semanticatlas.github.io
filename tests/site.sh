@@ -16,7 +16,7 @@ grep -q 'suggested links' "$out/index.html"
 grep -q 'href="/privacy/"' "$out/index.html"
 grep -q 'href="/obsidian/"' "$out/index.html"
 grep -q 'not yet in the Obsidian community plugin directory' "$out/obsidian/index.html"
-for image in related-notes-desktop link-graph-desktop landscape-desktop clusters-desktop explorer-desktop physics-desktop space-3d-desktop over-time-desktop structure-desktop ask-vault-desktop sources-review-desktop statistics-desktop model-consent-desktop graph-expanded-mobile explorer-mobile landscape-mobile clusters-mobile over-time-mobile; do
+for image in related-notes-desktop link-graph-desktop landscape-desktop clusters-desktop explorer-desktop physics-desktop space-3d-desktop over-time-desktop structure-desktop ask-vault-desktop sources-review-desktop statistics-desktop model-consent-desktop graph-expanded-mobile explorer-mobile landscape-mobile clusters-mobile over-time-mobile focus-2d-mobile focus-3d-mobile; do
   test -s "$out/screenshots/$image.png"
   grep -q "screenshots/$image.png" "$out/obsidian/index.html"
 done
