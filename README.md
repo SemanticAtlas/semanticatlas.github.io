@@ -4,7 +4,7 @@ Hugo source for the Semantic Atlas website and reusable brand assets. The copy d
 
 Use extensionless URLs for pages. The plugin feature page lives at `/obsidian/` and the privacy page at `/privacy/`; the previous `/privacy.html` provides a client-side compatibility redirect.
 
-The Obsidian page uses desktop and Android screenshots from the plugin repository's synthetic demonstration vault. Keep captions and screenshots aligned with the development build they show.
+The Obsidian page uses desktop and Android screenshots from the plugin repository's synthetic demonstration vault. The desktop campaign was refreshed on 2 December 2026; the mobile screenshots are from an earlier development build. Keep captions and screenshots aligned with the builds they show.
 
 ## Develop
 

@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Changed
 
+- Refresh desktop screenshots and show the timeline, heatmap, question and indexing statistics views; mark mobile images as older captures.
 - Describe discovery features and disclose optional source-backed answer requests.
 - Reflect the core's new 3D environment and display capabilities in the development-build description.
 - Point Orbit Gizmo links to its new repository in the SemanticAtlas organization.
