@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Changed
 
+- Describe what index sharing writes since plugin 0.2.2: the snapshot in safetensors files and the computer's analysis (cluster names and keywords, measures, positions, suggested links), still without note text.
 - Refresh desktop screenshots and show the timeline, heatmap, question and indexing statistics views; mark mobile images as older captures.
 - Describe discovery features and disclose optional source-backed answer requests.
 - Reflect the core's new 3D environment and display capabilities in the development-build description.
