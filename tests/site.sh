@@ -18,6 +18,7 @@ grep -q 'href="/obsidian/"' "$out/index.html"
 grep -q 'https://community.obsidian.md/plugins/semantic-atlas' "$out/obsidian/index.html"
 grep -q 'obsidian://show-plugin?id=semantic-atlas' "$out/obsidian/index.html"
 grep -q 'id="install"' "$out/obsidian/index.html"
+grep -q 'https://forum.obsidian.md/t/semantic-atlas-for-obsidian-explore-your-vault-by-meaning-semantic-search-maps-graphs-local-first/122574' "$out/obsidian/index.html"
 grep -q 'Obsidian 1.13.4' "$out/obsidian/index.html"
 if grep -q 'not yet in the Obsidian community' "$out/obsidian/index.html" "$out/index.html"; then
   echo 'The plugin is in the Obsidian community directory' >&2

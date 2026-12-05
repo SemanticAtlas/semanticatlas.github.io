@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Changed
 
+- Link the Obsidian page to the plugin's thread on the Obsidian forum.
 - Semantic Atlas for Obsidian is in the Obsidian community directory: the Obsidian page explains how to install it (directory page, a link that opens it in Obsidian, setup of the semantic index, Obsidian 1.13.4 or later), and the home page links to it.
 - Link the MCP companion to its renamed repository, `semantic-atlas-obsidian-mcp`.
 - Describe what index sharing writes since plugin 0.2.2: the snapshot in safetensors files and the computer's analysis (cluster names and keywords, measures, positions, suggested links), still without note text.
