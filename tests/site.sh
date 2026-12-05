@@ -15,7 +15,14 @@ grep -q 'Early development' "$out/index.html"
 grep -q 'suggested links' "$out/index.html"
 grep -q 'href="/privacy/"' "$out/index.html"
 grep -q 'href="/obsidian/"' "$out/index.html"
-grep -q 'not yet in the Obsidian community plugin directory' "$out/obsidian/index.html"
+grep -q 'https://community.obsidian.md/plugins/semantic-atlas' "$out/obsidian/index.html"
+grep -q 'obsidian://show-plugin?id=semantic-atlas' "$out/obsidian/index.html"
+grep -q 'id="install"' "$out/obsidian/index.html"
+grep -q 'Obsidian 1.13.4' "$out/obsidian/index.html"
+if grep -q 'not yet in the Obsidian community' "$out/obsidian/index.html" "$out/index.html"; then
+  echo 'The plugin is in the Obsidian community directory' >&2
+  exit 1
+fi
 for image in related-notes-desktop link-graph-desktop landscape-desktop clusters-desktop explorer-desktop physics-desktop space-3d-desktop over-time-desktop structure-desktop ask-vault-desktop sources-review-desktop statistics-desktop model-consent-desktop graph-expanded-mobile explorer-mobile landscape-mobile clusters-mobile over-time-mobile focus-2d-mobile focus-3d-mobile; do
   test -s "$out/screenshots/$image.png"
   grep -q "screenshots/$image.png" "$out/obsidian/index.html"
@@ -27,14 +34,14 @@ grep -q 'screenshots/space-3d-desktop.png' "$out/index.html"
 grep -q 'Google Fonts' "$out/privacy/index.html"
 grep -q 'semantic-atlas-models' "$out/index.html"
 grep -q 'semantic-atlas-pwo' "$out/index.html"
-grep -q 'https://github.com/SemanticAtlas/semantic-atlas-mcp' "$out/index.html"
+grep -q 'https://github.com/SemanticAtlas/semantic-atlas-obsidian-mcp' "$out/index.html"
 grep -q 'Semantic Atlas MCP' "$out/index.html"
 grep -q 'https://github.com/SemanticAtlas/orbit-gizmo' "$out/index.html"
 if grep -q 'github.com/s-celles/orbit-gizmo' "$out/index.html"; then
   echo 'Orbit Gizmo links must use its current repository' >&2
   exit 1
 fi
-grep -q 'not yet in the Obsidian community directory' "$out/index.html"
+grep -q 'https://community.obsidian.md/plugins/semantic-atlas' "$out/index.html"
 grep -q 'not a commitment to ship' "$out/index.html"
 grep -q 'ground grid and stars' "$out/index.html"
 grep -q 'may contain selected note text' "$out/privacy/index.html"
