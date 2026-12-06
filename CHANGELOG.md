@@ -6,8 +6,10 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Changed
 
+- Refresh mobile screenshots in English with system bars removed and use synthetic dates in the timeline.
 - List the example vault among the projects on the home page.
 - Link the Obsidian page to the example vault repository.
+
 - Describe filtering and provenance of property links in the Obsidian graph, released in plugin 0.5.0.
 
 - Link the Obsidian page to the plugin's thread on the Obsidian forum.
@@ -24,6 +26,8 @@ All notable changes to this project will be documented in this file. The format 
 - Present Semantic Atlas as an application-independent ecosystem, with Obsidian as one application.
 
 ### Added
+
+- Show property-name filters and link provenance using the demonstration vault.
 
 - List the optional Semantic Atlas MCP desktop companion in the ecosystem.
 

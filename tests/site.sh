@@ -25,10 +25,15 @@ if grep -q 'not yet in the Obsidian community' "$out/obsidian/index.html" "$out/
   echo 'The plugin is in the Obsidian community directory' >&2
   exit 1
 fi
-for image in related-notes-desktop link-graph-desktop landscape-desktop clusters-desktop explorer-desktop physics-desktop space-3d-desktop over-time-desktop structure-desktop ask-vault-desktop sources-review-desktop statistics-desktop model-consent-desktop graph-expanded-mobile explorer-mobile landscape-mobile clusters-mobile over-time-mobile focus-2d-mobile focus-3d-mobile; do
+for image in related-notes-desktop link-graph-desktop landscape-desktop clusters-desktop explorer-desktop physics-desktop space-3d-desktop over-time-desktop structure-desktop ask-vault-desktop sources-review-desktop statistics-desktop model-consent-desktop graph-expanded-mobile local-graph-settings-mobile explorer-mobile landscape-mobile clusters-mobile over-time-mobile focus-2d-mobile focus-3d-mobile; do
   test -s "$out/screenshots/$image.png"
   grep -q "screenshots/$image.png" "$out/obsidian/index.html"
 done
+for image in property-links-all-desktop property-links-filtered-desktop; do
+  test -s "$out/screenshots/$image.png"
+  grep -q "screenshots/$image.png" "$out/obsidian/index.html"
+done
+grep -q 'filter by property name' "$out/obsidian/index.html"
 grep -q 'url=/privacy/' "$out/privacy.html"
 grep -q 'screenshots/link-graph-desktop.png' "$out/index.html"
 grep -q 'screenshots/physics-desktop.png' "$out/index.html"
