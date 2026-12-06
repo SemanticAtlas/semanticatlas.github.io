@@ -7,6 +7,6 @@
 - [Maintenance](docs/MAINTENANCE.md): dependency updates and Hugo upgrades.
 - [Privacy](https://semanticatlas.github.io/privacy/): plugin and website privacy information.
 - [Projects](https://semanticatlas.github.io/#ecosystem): applications, models, reusable libraries and Orbit Gizmo.
-- [Obsidian plugin features](https://semanticatlas.github.io/obsidian/): current development-build features.
+- [Obsidian plugin features](https://semanticatlas.github.io/obsidian/): released features, including property-link filters and provenance.
 - [Obsidian plugin repository](https://github.com/SemanticAtlas/semantic-atlas-obsidian): code and installation.
 - [Semantic Atlas MCP](https://github.com/SemanticAtlas/semantic-atlas-mcp): optional desktop companion for local MCP clients and reviewed note edits.

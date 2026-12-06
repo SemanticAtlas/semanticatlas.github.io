@@ -6,6 +6,8 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Changed
 
+- Describe filtering and provenance of property links in the Obsidian graph, released in plugin 0.5.0.
+
 - Link the Obsidian page to the plugin's thread on the Obsidian forum.
 - Semantic Atlas for Obsidian is in the Obsidian community directory: the Obsidian page explains how to install it (directory page, a link that opens it in Obsidian, setup of the semantic index, Obsidian 1.13.4 or later), and the home page links to it.
 - Link the MCP companion to its renamed repository, `semantic-atlas-obsidian-mcp`.
