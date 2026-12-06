@@ -9,4 +9,5 @@
 - [Projects](https://semanticatlas.github.io/#ecosystem): applications, models, reusable libraries and Orbit Gizmo.
 - [Obsidian plugin features](https://semanticatlas.github.io/obsidian/): released features, including property-link filters and provenance.
 - [Obsidian plugin repository](https://github.com/SemanticAtlas/semantic-atlas-obsidian): code and installation.
+- [Example vault](https://github.com/SemanticAtlas/semantic-atlas-demo-vault): synthetic notes for trying the Obsidian plugin.
 - [Semantic Atlas MCP](https://github.com/SemanticAtlas/semantic-atlas-mcp): optional desktop companion for local MCP clients and reviewed note edits.

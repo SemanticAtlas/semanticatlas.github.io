@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Changed
 
+- List the example vault among the projects on the home page.
 - Link the Obsidian page to the example vault repository.
 - Describe filtering and provenance of property links in the Obsidian graph, released in plugin 0.5.0.
 
