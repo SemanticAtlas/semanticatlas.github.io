@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file. The format 
 
 ### Changed
 
+- Link the Obsidian page to the example vault repository.
 - Describe filtering and provenance of property links in the Obsidian graph, released in plugin 0.5.0.
 
 - Link the Obsidian page to the plugin's thread on the Obsidian forum.
